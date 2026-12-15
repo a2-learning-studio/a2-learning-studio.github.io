@@ -85,7 +85,10 @@ body{min-height:100vh;overflow-x:hidden}
 .plat h3 .accent4{color:#f0905f}
 .plat-cta.game-cta{background:linear-gradient(135deg,#15803d,#166534);color:#fff}
 .plat-cta.civic-cta{background:linear-gradient(135deg,#c2410c,#9a3412);color:#fff}
-.plat-cta.game-cta:hover,.plat-cta.civic-cta:hover{filter:brightness(1.12)}
+.plat-badge.hazard{background:rgba(250,204,21,.13);color:#facc15;border:1px solid rgba(250,204,21,.3)}
+.plat h3 .accent5{color:#facc15}
+.plat-cta.hazard-cta{background:linear-gradient(135deg,#a16207,#854d0e);color:#fff}
+.plat-cta.game-cta:hover,.plat-cta.civic-cta:hover,.plat-cta.hazard-cta:hover{filter:brightness(1.12)}
 .plat-cta:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
 @media(prefers-reduced-motion:reduce){.plat,.plat-cta{transition:none}.plat:hover{transform:none}}
 
@@ -108,7 +111,7 @@ body{min-height:100vh;overflow-x:hidden}
   <div class="hero-stats">
     <div class="hero-stat"><div class="num">300+</div><div class="lbl">Students Engaged</div></div>
     <div class="hero-stat"><div class="num">96%</div><div class="lbl">Student Endorsement</div></div>
-    <div class="hero-stat"><div class="num">5</div><div class="lbl">Platforms &amp; Games Live</div></div>
+    <div class="hero-stat"><div class="num">6</div><div class="lbl">Platforms &amp; Games Live</div></div>
     <div class="hero-stat"><div class="num">7</div><div class="lbl">Courses Served</div></div>
   </div>
   <div class="by">Built by <a href="https://facultyweb.kennesaw.edu/akeyvanf/" target="_blank">Dr. Ali Keyvanfar</a> &amp; Dr. Arezou Shafaghat · Kennesaw State University · Department of Construction Management</div>
@@ -202,7 +205,7 @@ body{min-height:100vh;overflow-x:hidden}
 </div>
 
 <h2 class="sec">Public games</h2>
-<p class="sec-note">Free, no sign-up, no personal data. Each one shows the facts and trade-offs and never takes a side on data centers.</p>
+<p class="sec-note">Free to play in the browser. Build the Campus and Pecan Grove need no sign-up, collect no personal data and never take a side on data centers. Risk Hunter runs on Google Labs and asks you to sign in with Google.</p>
 <div class="platforms">
 
   <!-- Build the Campus -->
@@ -255,6 +258,31 @@ body{min-height:100vh;overflow-x:hidden}
     </div>
     <div class="plat-course">Status: <strong>Play-test, 4 Nov 2026</strong> · for library programs</div>
     <a href="https://a2-learning-studio.github.io/pecan-grove-playtest/" class="plat-cta civic-cta">▶ Play Pecan Grove</a>
+  </div>
+
+  <!-- Risk Hunter -->
+  <div class="plat">
+    <div class="plat-header">
+      <div class="plat-badge hazard">3D Risk Game</div>
+      <h3>Risk <span class="accent5">Hunter</span></h3>
+      <p class="desc">Inspect a construction project from planning to handover: walk a 3D job site, spot the risks, rate them and choose the controls. Pick a downtown lot, a riverside bridge zone or a suburban school campus, or start with a short training run.</p>
+      <div class="plat-tags">
+        <span class="plat-tag">3D Job Site</span>
+        <span class="plat-tag">Hazard Spotting</span>
+        <span class="plat-tag">Risk Rating</span>
+        <span class="plat-tag">Controls</span>
+        <span class="plat-tag">Training Run</span>
+        <span class="plat-tag">Class Codes</span>
+        <span class="plat-tag">Instructor Tools</span>
+      </div>
+      <div class="plat-metrics">
+        <div class="pm am"><div class="pmN">3</div><div class="pmL">Job Sites</div></div>
+        <div class="pm or"><div class="pmN">4</div><div class="pmL">Project Phases</div></div>
+        <div class="pm cy"><div class="pmN">3D</div><div class="pmL">Site View</div></div>
+      </div>
+    </div>
+    <div class="plat-course">Runs on <strong>Google Labs</strong> · needs a Google sign-in</div>
+    <a href="https://a2-learning-studio.github.io/risk-hunter/" class="plat-cta hazard-cta">▶ Play Risk Hunter</a>
   </div>
 
 </div>
