@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A² Learning Studio — AI-Enhanced Construction Management Education</title>
-<meta name="description" content="Interactive learning platforms integrating GenAI as formative assessment agents for data-rich, student-centered success in construction management education. Built by Dr. Ali Keyvanfar at Kennesaw State University.">
+<meta name="description" content="Interactive learning platforms integrating GenAI as formative assessment agents for data-rich, student-centered success in construction management education. Built by Dr. Ali Keyvanfar and Dr. Arezou Shafaghat at Kennesaw State University.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
@@ -76,8 +76,22 @@ body{min-height:100vh;overflow-x:hidden}
 .footer-logos{display:flex;justify-content:center;gap:1.5rem;margin-top:.8rem;flex-wrap:wrap}
 .footer-logo{font-size:.68rem;font-weight:600;color:var(--dim);padding:.3rem .8rem;border:1px solid var(--bdr);border-radius:6px}
 
+/* Section headings and game cards */
+.sec{max-width:900px;margin:0 auto .4rem;padding:0 2rem;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.sec-note{max-width:900px;margin:0 auto 1.2rem;padding:0 2rem;font-size:.85rem;color:var(--dim);line-height:1.5}
+.plat-badge.game{background:rgba(34,197,94,.15);color:var(--gn);border:1px solid rgba(34,197,94,.3)}
+.plat-badge.civic{background:rgba(234,120,72,.15);color:#f0905f;border:1px solid rgba(234,120,72,.3)}
+.plat h3 .accent3{color:var(--gn)}
+.plat h3 .accent4{color:#f0905f}
+.plat-cta.game-cta{background:linear-gradient(135deg,#15803d,#166534);color:#fff}
+.plat-cta.civic-cta{background:linear-gradient(135deg,#c2410c,#9a3412);color:#fff}
+.plat-cta.game-cta:hover,.plat-cta.civic-cta:hover{filter:brightness(1.12)}
+.plat-cta:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+@media(prefers-reduced-motion:reduce){.plat,.plat-cta{transition:none}.plat:hover{transform:none}}
+
 @media(max-width:600px){
   .platforms{grid-template-columns:1fr;padding:0 1rem 2rem}
+  .sec,.sec-note{padding:0 1rem}
   .hero{padding:2rem 1rem 1.5rem}
   .hero-stats{gap:1.5rem}
   .plat-metrics{grid-template-columns:repeat(2,1fr)}
@@ -94,12 +108,14 @@ body{min-height:100vh;overflow-x:hidden}
   <div class="hero-stats">
     <div class="hero-stat"><div class="num">300+</div><div class="lbl">Students Engaged</div></div>
     <div class="hero-stat"><div class="num">96%</div><div class="lbl">Student Endorsement</div></div>
-    <div class="hero-stat"><div class="num">3</div><div class="lbl">Platforms Live</div></div>
+    <div class="hero-stat"><div class="num">5</div><div class="lbl">Platforms &amp; Games Live</div></div>
     <div class="hero-stat"><div class="num">7</div><div class="lbl">Courses Served</div></div>
   </div>
-  <div class="by">Built by <a href="https://facultyweb.kennesaw.edu/akeyvanf/" target="_blank">Dr. Ali Keyvanfar</a> · Kennesaw State University · Department of Construction Management</div>
+  <div class="by">Built by <a href="https://facultyweb.kennesaw.edu/akeyvanf/" target="_blank">Dr. Ali Keyvanfar</a> &amp; Dr. Arezou Shafaghat · Kennesaw State University · Department of Construction Management</div>
 </div>
 
+<h2 class="sec">Course platforms</h2>
+<p class="sec-note">Used in KSU construction management courses, with AI formative feedback built in.</p>
 <div class="platforms">
 
   <!-- BuildSim -->
@@ -185,6 +201,64 @@ body{min-height:100vh;overflow-x:hidden}
 
 </div>
 
+<h2 class="sec">Public games</h2>
+<p class="sec-note">Free, no sign-up, no personal data. Each one shows the facts and trade-offs and never takes a side on data centers.</p>
+<div class="platforms">
+
+  <!-- Build the Campus -->
+  <div class="plat">
+    <div class="plat-header">
+      <div class="plat-badge game">3D Construction Game</div>
+      <h3>Build the <span class="accent3">Campus</span></h3>
+      <p class="desc">You are the construction manager. Build a data center campus on a made-up 45-acre Georgia site next to a street of homes, one phase at a time: keep the schedule, the budget and the crew safe, and work with the neighbors as issue cards interrupt the plan.</p>
+      <div class="plat-tags">
+        <span class="plat-tag">3D Site Map</span>
+        <span class="plat-tag">Critical Path</span>
+        <span class="plat-tag">Schedule</span>
+        <span class="plat-tag">Budget</span>
+        <span class="plat-tag">Safety</span>
+        <span class="plat-tag">Neighbor Relations</span>
+        <span class="plat-tag">Issue Cards</span>
+        <span class="plat-tag">Recorded Voice</span>
+        <span class="plat-tag">Keyboard Play</span>
+      </div>
+      <div class="plat-metrics">
+        <div class="pm gn"><div class="pmN">9</div><div class="pmL">Build Phases</div></div>
+        <div class="pm am"><div class="pmN">~20</div><div class="pmL">Minutes to Play</div></div>
+        <div class="pm cy"><div class="pmN">12+</div><div class="pmL">Ages</div></div>
+      </div>
+    </div>
+    <div class="plat-course">Status: <strong>Play-test v1.5</strong> · free, works offline</div>
+    <a href="https://a2-learning-studio.github.io/data-center-build-playtest/" class="plat-cta game-cta">▶ Play Build the Campus</a>
+  </div>
+
+  <!-- Pecan Grove -->
+  <div class="plat">
+    <div class="plat-header">
+      <div class="plat-badge civic">Bilingual Civic Game</div>
+      <h3>Community Builders of <span class="accent4">Pecan Grove</span></h3>
+      <p class="desc">A free, bilingual game for kids 8 to 14, played with a grown-up at public libraries. Kids live in a made-up Georgia town that is deciding about a data center and practice civic skills: noticing change, asking good questions, listening, checking facts, speaking up kindly and planning together.</p>
+      <div class="plat-tags">
+        <span class="plat-tag">English / Español</span>
+        <span class="plat-tag">Read-Aloud Voice</span>
+        <span class="plat-tag">Quiet Mode</span>
+        <span class="plat-tag">Town Map</span>
+        <span class="plat-tag">Play with a Grown-up</span>
+        <span class="plat-tag">Public Libraries</span>
+        <span class="plat-tag">Feedback Built In</span>
+      </div>
+      <div class="plat-metrics">
+        <div class="pm or"><div class="pmN">15</div><div class="pmL">Civic Skills</div></div>
+        <div class="pm am"><div class="pmN">8–14</div><div class="pmL">Ages</div></div>
+        <div class="pm gn"><div class="pmN">2</div><div class="pmL">Languages</div></div>
+      </div>
+    </div>
+    <div class="plat-course">Status: <strong>Play-test, 4 Nov 2026</strong> · for library programs</div>
+    <a href="https://a2-learning-studio.github.io/pecan-grove-playtest/" class="plat-cta civic-cta">▶ Play Pecan Grove</a>
+  </div>
+
+</div>
+
 <!-- Validation -->
 <div class="validation">
   <div class="val-card">
@@ -200,9 +274,9 @@ body{min-height:100vh;overflow-x:hidden}
 </div>
 
 <div class="footer">
-  <p><strong>A² Learning Studio</strong> · Dr. Ali Keyvanfar · Kennesaw State University</p>
+  <p><strong>A² Learning Studio</strong> · Dr. Ali Keyvanfar &amp; Dr. Arezou Shafaghat · Kennesaw State University</p>
   <p>Department of Construction Management · College of Architecture &amp; Construction Management</p>
-  <p><a href="https://facultyweb.kennesaw.edu/akeyvanf/">Faculty Profile</a> · <a href="https://facultyweb.kennesaw.edu/akeyvanf/Fun%20Yet%20Relevant.php">AI Innovation Portfolio</a> · <a href="https://scholar.google.com/citations?user=nPs2iWkAAAAJ&hl=en">Google Scholar</a></p>
+  <p><a href="https://facultyweb.kennesaw.edu/akeyvanf/">Faculty Profile</a> · <a href="https://facultyweb.kennesaw.edu/akeyvanf/Fun%20Yet%20Relevant.php">AI Innovation Portfolio</a> · <a href="ecosystem.html">Data Ecosystem Map</a> · <a href="https://scholar.google.com/citations?user=nPs2iWkAAAAJ&hl=en">Google Scholar</a></p>
   <div class="footer-logos">
     <span class="footer-logo">🏛️ Kennesaw State University</span>
     <span class="footer-logo">🏛️ Georgia Institute of Technology</span>
